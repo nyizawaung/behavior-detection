@@ -1,0 +1,13 @@
+{
+    "actions": {
+        "Fighting": {
+            "description": "Engaging in physical combat with another person, which may include punching, kicking, or wrestling."
+        },
+        "Standing": {
+            "description": "Remaining upright on the feet without significant movement or interaction with others."
+        },
+        "Walking": {
+            "description": "Moving from one place to another on foot."
+        }
+    }
+}
